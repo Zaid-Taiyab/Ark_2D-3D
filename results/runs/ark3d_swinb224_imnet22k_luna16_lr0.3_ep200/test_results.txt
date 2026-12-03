@@ -1,0 +1,16 @@
+Omni-pretraining stage:
+Epoch 0000:
+LUNA16 Validation Loss = 0.68342:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.5168	0.6435	0.5815], 
+Teacher AUC = [0.4697	0.4279	0.4176]
+LUNA16: Student mAUC = 0.5806, Teacher mAUC = 0.4384
+Omni-pretraining stage:
+Epoch 0010:
+LUNA16 Validation Loss = 0.61057:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.4976	0.502 	0.4705], 
+Teacher AUC = [0.5461	0.4667	0.4161]
+LUNA16: Student mAUC = 0.4900, Teacher mAUC = 0.4763

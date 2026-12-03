@@ -1,0 +1,3 @@
+=== 2026-10-24 01:25:38  job 66449327  restart 0  host sg011  peak_lr 0.3
+  git: switchable-3d 28bfa71  uncommitted files: 3
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB

@@ -1,0 +1,84 @@
+
+VinDrCXR:
+
+  data_dir: /scratch/ztaiyab/ark_plus/experiments/vindr_cxr/datasets/VinDr_CXR
+
+  train_list: /scratch/ztaiyab/ark_code/Ark/Ark_Plus/dataset/VinDrCXR/VinDrCXR_train_pe_global_one.txt
+
+  val_list: /scratch/ztaiyab/ark_code/Ark/Ark_Plus/dataset/VinDrCXR/VinDrCXR_test_pe_global_one.txt
+
+  test_list: /scratch/ztaiyab/ark_code/Ark/Ark_Plus/dataset/VinDrCXR/VinDrCXR_test_pe_global_one.txt
+
+  diseases: ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+  task_type: multi-label classification
+
+ChestXray14:
+
+  data_dir: /scratch/ztaiyab/ark_plus/experiments/nih_chestxray14/datasets/nih_chestxray14/images
+
+  train_list: /scratch/ztaiyab/ark_code/Ark/Ark_Plus/dataset/ChestXray14/Xray14_train_official.txt
+
+  val_list: /scratch/ztaiyab/ark_code/Ark/Ark_Plus/dataset/ChestXray14/Xray14_val_official.txt
+
+  test_list: /scratch/ztaiyab/ark_code/Ark/Ark_Plus/dataset/ChestXray14/Xray14_test_official.txt
+
+  diseases: ['Atelectasis', 'Cardiomegaly', 'Effusion', 'Infiltration', 'Mass', 'Nodule', 'Pneumonia', 'Pneumothorax', 'Consolidation', 'Edema', 'Emphysema', 'Fibrosis', 'Pleural_Thickening', 'Hernia']
+
+  task_type: multi-label classification
+
+# ======================= 3D CT datasets (append to datasets_config.yaml) =======================
+# drr_head / return_drr are FALSE: pure 3D baselines. Set both to true only for the 2D+3D runs.
+LUNA16:
+  loader: CTVolume
+  dims: 3
+  data_dir: /scratch/ztaiyab/data/LUNA16_ark
+  train_list: /scratch/ztaiyab/data/LUNA16_ark/lists/train.txt
+  val_list: /scratch/ztaiyab/data/LUNA16_ark/lists/val.txt
+  test_list: /scratch/ztaiyab/data/LUNA16_ark/lists/test.txt
+  diseases: ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+  task_type: multi-label classification
+  batch_size: 8
+  accum_steps: 1
+  drr_head: false
+  dataset_kwargs:
+    volume_size: [128, 224, 224]
+    drr_dir: drr
+    drr_size: 224
+    return_drr: false
+
+RICORD:
+  loader: CTVolume
+  dims: 3
+  data_dir: /scratch/ztaiyab/data/RICORD_ark
+  train_list: /scratch/ztaiyab/data/RICORD_ark/lists/train.txt
+  val_list: /scratch/ztaiyab/data/RICORD_ark/lists/val.txt
+  test_list: /scratch/ztaiyab/data/RICORD_ark/lists/test.txt
+  diseases: ['COVID-19']
+  task_type: binary classification
+  batch_size: 8
+  accum_steps: 1
+  drr_head: false
+  dataset_kwargs:
+    volume_size: [128, 224, 224]
+    drr_dir: drr
+    drr_size: 224
+    return_drr: false
+
+CTRATE:
+  loader: CTVolume
+  dims: 3
+  data_dir: /scratch/ztaiyab/data/CTRATE_ark
+  train_list: /scratch/ztaiyab/data/CTRATE_ark/lists/train.txt
+  val_list: /scratch/ztaiyab/data/CTRATE_ark/lists/val.txt
+  test_list: /scratch/ztaiyab/data/CTRATE_ark/lists/test.txt
+  diseases: ['Medical material', 'Arterial wall calcification', 'Cardiomegaly', 'Pericardial effusion', 'Coronary artery wall calcification', 'Hiatal hernia', 'Lymphadenopathy', 'Emphysema', 'Atelectasis', 'Lung nodule', 'Lung opacity', 'Pulmonary fibrotic sequela', 'Pleural effusion', 'Mosaic attenuation pattern', 'Peribronchial thickening', 'Consolidation', 'Bronchiectasis', 'Interlobular septal thickening']
+  task_type: multi-label classification
+  batch_size: 8
+  accum_steps: 1
+  drr_head: false
+  dataset_kwargs:
+    volume_size: [128, 224, 224]
+    drr_dir: drr
+    drr_size: 224
+    return_drr: false

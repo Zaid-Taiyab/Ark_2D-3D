@@ -1,0 +1,40 @@
+Omni-pretraining stage:
+Epoch 0000:
+ChestXray14 Validation Loss = 0.71363:
+ChestXray14 Disease = ['Atelectasis', 'Cardiomegaly', 'Effusion', 'Infiltration', 'Mass', 'Nodule', 'Pneumonia', 'Pneumothorax', 'Consolidation', 'Edema', 'Emphysema', 'Fibrosis', 'Pleural_Thickening', 'Hernia']
+
+ChestXray14: Student AUC = [0.4633	0.4934	0.5343	0.4421	0.5629	0.5268	0.5198	0.4334	0.4869	0.553
+ 0.4858	0.4125	0.542 	0.3287], 
+Teacher AUC = [0.5313	0.4927	0.4391	0.5461	0.4578	0.5407	0.5176	0.4885	0.4727	0.4815
+ 0.4837	0.6254	0.4727	0.6756]
+ChestXray14: Student mAUC = 0.4846, Teacher mAUC = 0.5161
+Omni-pretraining stage:
+Epoch 0010:
+ChestXray14 Validation Loss = 0.13403:
+ChestXray14 Disease = ['Atelectasis', 'Cardiomegaly', 'Effusion', 'Infiltration', 'Mass', 'Nodule', 'Pneumonia', 'Pneumothorax', 'Consolidation', 'Edema', 'Emphysema', 'Fibrosis', 'Pleural_Thickening', 'Hernia']
+
+ChestXray14: Student AUC = [0.7574	0.8687	0.8106	0.7019	0.799 	0.7409	0.7156	0.8508	0.7408	0.8408
+ 0.8555	0.7938	0.7522	0.829 ], 
+Teacher AUC = [0.696 	0.7865	0.7755	0.6792	0.7262	0.6876	0.6416	0.7953	0.7025	0.7971
+ 0.7389	0.7271	0.7138	0.6837]
+ChestXray14: Student mAUC = 0.7898, Teacher mAUC = 0.7251
+Omni-pretraining stage:
+Epoch 0020:
+ChestXray14 Validation Loss = 0.13214:
+ChestXray14 Disease = ['Atelectasis', 'Cardiomegaly', 'Effusion', 'Infiltration', 'Mass', 'Nodule', 'Pneumonia', 'Pneumothorax', 'Consolidation', 'Edema', 'Emphysema', 'Fibrosis', 'Pleural_Thickening', 'Hernia']
+
+ChestXray14: Student AUC = [0.7689	0.8759	0.8226	0.7007	0.8093	0.7387	0.7278	0.8578	0.7541	0.8457
+ 0.8755	0.8207	0.7692	0.8607], 
+Teacher AUC = [0.767 	0.8753	0.8242	0.6985	0.806 	0.74  	0.7166	0.8537	0.7479	0.8409
+ 0.8582	0.8033	0.758 	0.8474]
+ChestXray14: Student mAUC = 0.8020, Teacher mAUC = 0.7955
+Omni-pretraining stage:
+Epoch 0030:
+ChestXray14 Validation Loss = 0.13180:
+ChestXray14 Disease = ['Atelectasis', 'Cardiomegaly', 'Effusion', 'Infiltration', 'Mass', 'Nodule', 'Pneumonia', 'Pneumothorax', 'Consolidation', 'Edema', 'Emphysema', 'Fibrosis', 'Pleural_Thickening', 'Hernia']
+
+ChestXray14: Student AUC = [0.7751	0.8769	0.8241	0.6988	0.819 	0.7565	0.7266	0.8467	0.7551	0.8481
+ 0.8986	0.8304	0.7774	0.9008], 
+Teacher AUC = [0.7823	0.885 	0.8319	0.6991	0.8258	0.7638	0.7345	0.8632	0.7605	0.8514
+ 0.8888	0.8278	0.7748	0.8979]
+ChestXray14: Student mAUC = 0.8096, Teacher mAUC = 0.8133

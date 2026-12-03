@@ -1,0 +1,48 @@
+Omni-pretraining stage:
+Epoch 0000:
+VinDrCXR Validation Loss = 0.67662:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.5654	0.4484	0.3941	0.5059	0.4116	0.3938], 
+Teacher AUC = [0.4418	0.3581	0.4977	0.4741	0.5175	0.5394]
+VinDrCXR: Student mAUC = 0.4532, Teacher mAUC = 0.4714
+ChestXray14 Validation Loss = 0.70250:
+ChestXray14 Disease = ['Atelectasis', 'Cardiomegaly', 'Effusion', 'Infiltration', 'Mass', 'Nodule', 'Pneumonia', 'Pneumothorax', 'Consolidation', 'Edema', 'Emphysema', 'Fibrosis', 'Pleural_Thickening', 'Hernia']
+
+ChestXray14: Student AUC = [0.4956	0.5695	0.4726	0.514 	0.4886	0.4898	0.4433	0.5238	0.4286	0.5394
+ 0.4972	0.4407	0.4598	0.4267], 
+Teacher AUC = [0.4968	0.4684	0.4794	0.5621	0.5249	0.533 	0.4821	0.4629	0.4313	0.392
+ 0.4589	0.4877	0.533 	0.4069]
+ChestXray14: Student mAUC = 0.4850, Teacher mAUC = 0.4800
+Omni-pretraining stage:
+Epoch 0010:
+VinDrCXR Validation Loss = 0.25605:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9056	0.7661	0.8803	0.8258	0.8513	0.8946], 
+Teacher AUC = [0.8872	0.7472	0.8594	0.7819	0.8503	0.8895]
+VinDrCXR: Student mAUC = 0.8540, Teacher mAUC = 0.8359
+ChestXray14 Validation Loss = 0.14340:
+ChestXray14 Disease = ['Atelectasis', 'Cardiomegaly', 'Effusion', 'Infiltration', 'Mass', 'Nodule', 'Pneumonia', 'Pneumothorax', 'Consolidation', 'Edema', 'Emphysema', 'Fibrosis', 'Pleural_Thickening', 'Hernia']
+
+ChestXray14: Student AUC = [0.7183	0.7382	0.7647	0.6867	0.6701	0.6946	0.6385	0.7787	0.6931	0.7937
+ 0.7368	0.762 	0.702 	0.5888], 
+Teacher AUC = [0.6556	0.6287	0.7195	0.6782	0.6123	0.6479	0.6196	0.7033	0.6827	0.7645
+ 0.6204	0.725 	0.6744	0.4637]
+ChestXray14: Student mAUC = 0.7119, Teacher mAUC = 0.6568
+Omni-pretraining stage:
+Epoch 0020:
+VinDrCXR Validation Loss = 0.24757:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9347	0.8191	0.902 	0.8703	0.8611	0.9105], 
+Teacher AUC = [0.9211	0.7882	0.8887	0.8496	0.8554	0.9019]
+VinDrCXR: Student mAUC = 0.8830, Teacher mAUC = 0.8675
+ChestXray14 Validation Loss = 0.13927:
+ChestXray14 Disease = ['Atelectasis', 'Cardiomegaly', 'Effusion', 'Infiltration', 'Mass', 'Nodule', 'Pneumonia', 'Pneumothorax', 'Consolidation', 'Edema', 'Emphysema', 'Fibrosis', 'Pleural_Thickening', 'Hernia']
+
+ChestXray14: Student AUC = [0.7359	0.8092	0.7867	0.6967	0.7302	0.7143	0.6815	0.7988	0.705 	0.8174
+ 0.7905	0.7746	0.7221	0.749 ], 
+Teacher AUC = [0.7277	0.7862	0.7774	0.6941	0.6978	0.7057	0.6667	0.7901	0.7001	0.8095
+ 0.7574	0.7685	0.7141	0.6504]
+ChestXray14: Student mAUC = 0.7509, Teacher mAUC = 0.7318

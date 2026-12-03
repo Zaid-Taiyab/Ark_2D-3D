@@ -1,0 +1,14 @@
+=== 2026-10-11 08:37:52  job 65599487  restart 0  host sg001
+  ea619591470d6e3b33eefbb1c44ebde6  main_ark.py
+  45161726b51f6eab4dd55995b8eb1a89  engine.py
+  1fcfb67d700f53242a4e3c64a355a7df  models.py
+  8984f5f662e1db1ddb395db707f7089c  trainer.py
+  5e59b939949056f2c7c9e6a72859b4e1  dataloader.py
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-10-11 16:29:32  job 65599487  restart 3  host sg010
+  ea619591470d6e3b33eefbb1c44ebde6  main_ark.py
+  45161726b51f6eab4dd55995b8eb1a89  engine.py
+  1fcfb67d700f53242a4e3c64a355a7df  models.py
+  8984f5f662e1db1ddb395db707f7089c  trainer.py
+  5e59b939949056f2c7c9e6a72859b4e1  dataloader.py
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB

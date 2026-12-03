@@ -1,0 +1,213 @@
+Omni-pretraining stage:
+Epoch 0000:
+VinDrCXR Validation Loss = 0.70918:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.4074	0.5847	0.5627	0.4923	0.34  	0.4833], 
+Teacher AUC = [0.5572	0.4289	0.5639	0.458 	0.5924	0.5743]
+VinDrCXR: Student mAUC = 0.4784, Teacher mAUC = 0.5291
+Omni-pretraining stage:
+Epoch 0010:
+VinDrCXR Validation Loss = 0.28074:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.8628	0.7565	0.8364	0.7891	0.8455	0.8889], 
+Teacher AUC = [0.8272	0.7168	0.8043	0.7184	0.8246	0.8562]
+VinDrCXR: Student mAUC = 0.8299, Teacher mAUC = 0.7913
+Omni-pretraining stage:
+Epoch 0020:
+VinDrCXR Validation Loss = 0.28496:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.8972	0.7698	0.8634	0.8625	0.8475	0.894 ], 
+Teacher AUC = [0.8859	0.7701	0.8664	0.8207	0.8612	0.9054]
+VinDrCXR: Student mAUC = 0.8557, Teacher mAUC = 0.8516
+Omni-pretraining stage:
+Epoch 0030:
+VinDrCXR Validation Loss = 0.34972:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.8935	0.7561	0.8498	0.8547	0.8285	0.8693], 
+Teacher AUC = [0.9088	0.7778	0.8791	0.8628	0.8597	0.906 ]
+VinDrCXR: Student mAUC = 0.8420, Teacher mAUC = 0.8657
+Omni-pretraining stage:
+Epoch 0040:
+VinDrCXR Validation Loss = 0.30205:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.931 	0.824 	0.8974	0.9052	0.8546	0.9055], 
+Teacher AUC = [0.9207	0.8018	0.89  	0.8892	0.8559	0.9051]
+VinDrCXR: Student mAUC = 0.8863, Teacher mAUC = 0.8771
+Omni-pretraining stage:
+Epoch 0050:
+VinDrCXR Validation Loss = 0.29865:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.933 	0.8476	0.8953	0.92  	0.8388	0.8909], 
+Teacher AUC = [0.9284	0.8299	0.8977	0.9054	0.8512	0.9025]
+VinDrCXR: Student mAUC = 0.8876, Teacher mAUC = 0.8858
+Omni-pretraining stage:
+Epoch 0060:
+VinDrCXR Validation Loss = 0.28259:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9455	0.8676	0.9061	0.9192	0.8506	0.9027], 
+Teacher AUC = [0.9402	0.8556	0.9051	0.9161	0.8527	0.905 ]
+VinDrCXR: Student mAUC = 0.8986, Teacher mAUC = 0.8958
+Omni-pretraining stage:
+Epoch 0070:
+VinDrCXR Validation Loss = 0.29886:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9405	0.8601	0.8978	0.9139	0.8405	0.8918], 
+Teacher AUC = [0.9384	0.8644	0.9036	0.9152	0.8476	0.9004]
+VinDrCXR: Student mAUC = 0.8908, Teacher mAUC = 0.8949
+Omni-pretraining stage:
+Epoch 0080:
+VinDrCXR Validation Loss = 0.33353:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9326	0.8551	0.8901	0.9005	0.8294	0.8811], 
+Teacher AUC = [0.9431	0.8707	0.9056	0.9178	0.8469	0.8999]
+VinDrCXR: Student mAUC = 0.8814, Teacher mAUC = 0.8973
+Omni-pretraining stage:
+Epoch 0090:
+VinDrCXR Validation Loss = 0.27509:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9522	0.8759	0.9049	0.9224	0.8431	0.8967], 
+Teacher AUC = [0.9445	0.8766	0.9064	0.9207	0.8461	0.8991]
+VinDrCXR: Student mAUC = 0.8992, Teacher mAUC = 0.8989
+Omni-pretraining stage:
+Epoch 0100:
+VinDrCXR Validation Loss = 0.30819:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9421	0.8665	0.8964	0.9127	0.8346	0.8873], 
+Teacher AUC = [0.9459	0.8786	0.907 	0.9205	0.8456	0.8985]
+VinDrCXR: Student mAUC = 0.8899, Teacher mAUC = 0.8994
+Omni-pretraining stage:
+Epoch 0110:
+VinDrCXR Validation Loss = 0.31656:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9388	0.8776	0.8952	0.8996	0.8323	0.8845], 
+Teacher AUC = [0.9453	0.8785	0.9049	0.918 	0.8435	0.8961]
+VinDrCXR: Student mAUC = 0.8880, Teacher mAUC = 0.8977
+Omni-pretraining stage:
+Epoch 0120:
+VinDrCXR Validation Loss = 0.27918:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9543	0.8885	0.9085	0.9213	0.8496	0.9018], 
+Teacher AUC = [0.947 	0.8807	0.9062	0.9192	0.8444	0.897 ]
+VinDrCXR: Student mAUC = 0.9040, Teacher mAUC = 0.8991
+Omni-pretraining stage:
+Epoch 0130:
+VinDrCXR Validation Loss = 0.29910:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9428	0.8751	0.9012	0.9099	0.8353	0.887 ], 
+Teacher AUC = [0.9468	0.8801	0.9054	0.9188	0.843 	0.8955]
+VinDrCXR: Student mAUC = 0.8919, Teacher mAUC = 0.8983
+Omni-pretraining stage:
+Epoch 0140:
+VinDrCXR Validation Loss = 0.28663:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9498	0.8793	0.9071	0.9216	0.8433	0.8957], 
+Teacher AUC = [0.9463	0.8793	0.9052	0.9181	0.8423	0.8946]
+VinDrCXR: Student mAUC = 0.8995, Teacher mAUC = 0.8976
+Omni-pretraining stage:
+Epoch 0150:
+VinDrCXR Validation Loss = 0.29651:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9486	0.8777	0.9034	0.9166	0.8389	0.8917], 
+Teacher AUC = [0.9462	0.8788	0.905 	0.9177	0.8417	0.894 ]
+VinDrCXR: Student mAUC = 0.8962, Teacher mAUC = 0.8972
+Omni-pretraining stage:
+Epoch 0160:
+VinDrCXR Validation Loss = 0.29308:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9489	0.8765	0.906 	0.9179	0.8407	0.8931], 
+Teacher AUC = [0.9465	0.879 	0.9055	0.9178	0.8418	0.894 ]
+VinDrCXR: Student mAUC = 0.8972, Teacher mAUC = 0.8974
+Omni-pretraining stage:
+Epoch 0170:
+VinDrCXR Validation Loss = 0.29638:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9462	0.8759	0.9052	0.9147	0.8381	0.8904], 
+Teacher AUC = [0.9464	0.8789	0.9055	0.9176	0.8416	0.8938]
+VinDrCXR: Student mAUC = 0.8951, Teacher mAUC = 0.8973
+Omni-pretraining stage:
+Epoch 0180:
+VinDrCXR Validation Loss = 0.29479:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9479	0.8765	0.9047	0.9145	0.8389	0.8907], 
+Teacher AUC = [0.9464	0.8788	0.9056	0.9176	0.8416	0.8937]
+VinDrCXR: Student mAUC = 0.8955, Teacher mAUC = 0.8973
+Omni-pretraining stage:
+Epoch 0190:
+VinDrCXR Validation Loss = 0.29851:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9455	0.8759	0.9033	0.9126	0.8371	0.8889], 
+Teacher AUC = [0.9464	0.8787	0.9055	0.9175	0.8415	0.8937]
+VinDrCXR: Student mAUC = 0.8939, Teacher mAUC = 0.8972
+Omni-pretraining stage:
+Epoch 0199:
+VinDrCXR Validation Loss = 0.29777:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9458	0.8765	0.9036	0.9133	0.8377	0.8895], 
+Teacher AUC = [0.9464	0.8787	0.9055	0.9175	0.8415	0.8937]
+VinDrCXR: Student mAUC = 0.8944, Teacher mAUC = 0.8972
+Omni-pretraining stage: 
+Student meanAUC = 
+[[0.4784]
+ [0.8299]
+ [0.8557]
+ [0.842 ]
+ [0.8863]
+ [0.8876]
+ [0.8986]
+ [0.8908]
+ [0.8814]
+ [0.8992]
+ [0.8899]
+ [0.888 ]
+ [0.904 ]
+ [0.8919]
+ [0.8995]
+ [0.8962]
+ [0.8972]
+ [0.8951]
+ [0.8955]
+ [0.8939]
+ [0.8944]] 
+Teacher meanAUC = 
+[[0.5291]
+ [0.7913]
+ [0.8516]
+ [0.8657]
+ [0.8771]
+ [0.8858]
+ [0.8958]
+ [0.8949]
+ [0.8973]
+ [0.8989]
+ [0.8994]
+ [0.8977]
+ [0.8991]
+ [0.8983]
+ [0.8976]
+ [0.8972]
+ [0.8974]
+ [0.8973]
+ [0.8973]
+ [0.8972]
+ [0.8972]]

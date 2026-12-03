@@ -1,0 +1,54 @@
+=== 2026-11-17 10:06:42  job 1751567  restart 0  host sg046  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 637d832  uncommitted files: 0
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-18 05:29:49  job 1751567  restart 1  host sg239  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 637d832  uncommitted files: 0
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-18 13:19:46  job 1751567  restart 2  host sg040  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 637d832  uncommitted files: 0
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-19 05:54:10  job 1751567  restart 3  host sg008  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 637d832  uncommitted files: 0
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-23 18:50:04  job 1751567  restart 4  host sg028  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-25 06:25:14  job 1751567  restart 5  host sg235  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-25 10:52:33  job 1751567  restart 6  host sg235  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-26 07:16:20  job 1751567  restart 7  host sg001  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-26 11:11:07  job 1751567  restart 8  host sg237  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-26 16:54:31  job 1751567  restart 9  host sg003  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-26 21:13:48  job 1751567  restart 10  host sg237  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-27 01:23:16  job 1751567  restart 11  host sg018  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-27 05:13:35  job 1751567  restart 12  host sg018  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-27 14:36:00  job 1751567  restart 13  host sg236  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-29 00:54:19  job 1751567  restart 14  host sg238  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-29 13:05:24  job 1751567  restart 15  host sg007  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-29 17:09:14  job 1751567  restart 16  host sg024  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-12-01 07:41:25  job 1751567  restart 17  host sg039  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 7e8a28a  uncommitted files: 1
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB

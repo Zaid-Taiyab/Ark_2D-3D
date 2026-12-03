@@ -1,0 +1,213 @@
+Omni-pretraining stage:
+Epoch 0000:
+RICORD Validation Loss = 0.70532:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.6828], 
+Teacher AUC = [0.598]
+RICORD: Student mAUC = 0.6828, Teacher mAUC = 0.5980
+Omni-pretraining stage:
+Epoch 0010:
+RICORD Validation Loss = 0.57280:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.7805], 
+Teacher AUC = [0.7748]
+RICORD: Student mAUC = 0.7805, Teacher mAUC = 0.7748
+Omni-pretraining stage:
+Epoch 0020:
+RICORD Validation Loss = 0.49475:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8182], 
+Teacher AUC = [0.7684]
+RICORD: Student mAUC = 0.8182, Teacher mAUC = 0.7684
+Omni-pretraining stage:
+Epoch 0030:
+RICORD Validation Loss = 0.54271:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8489], 
+Teacher AUC = [0.8339]
+RICORD: Student mAUC = 0.8489, Teacher mAUC = 0.8339
+Omni-pretraining stage:
+Epoch 0040:
+RICORD Validation Loss = 0.55337:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.9052], 
+Teacher AUC = [0.8639]
+RICORD: Student mAUC = 0.9052, Teacher mAUC = 0.8639
+Omni-pretraining stage:
+Epoch 0050:
+RICORD Validation Loss = 0.73584:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8831], 
+Teacher AUC = [0.8681]
+RICORD: Student mAUC = 0.8831, Teacher mAUC = 0.8681
+Omni-pretraining stage:
+Epoch 0060:
+RICORD Validation Loss = 0.86027:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8838], 
+Teacher AUC = [0.8795]
+RICORD: Student mAUC = 0.8838, Teacher mAUC = 0.8795
+Omni-pretraining stage:
+Epoch 0070:
+RICORD Validation Loss = 0.79393:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8411], 
+Teacher AUC = [0.8838]
+RICORD: Student mAUC = 0.8411, Teacher mAUC = 0.8838
+Omni-pretraining stage:
+Epoch 0080:
+RICORD Validation Loss = 0.93382:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8817], 
+Teacher AUC = [0.876]
+RICORD: Student mAUC = 0.8817, Teacher mAUC = 0.8760
+Omni-pretraining stage:
+Epoch 0090:
+RICORD Validation Loss = 1.02972:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.866], 
+Teacher AUC = [0.8795]
+RICORD: Student mAUC = 0.8660, Teacher mAUC = 0.8795
+Omni-pretraining stage:
+Epoch 0100:
+RICORD Validation Loss = 1.03203:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8703], 
+Teacher AUC = [0.886]
+RICORD: Student mAUC = 0.8703, Teacher mAUC = 0.8860
+Omni-pretraining stage:
+Epoch 0110:
+RICORD Validation Loss = 0.92313:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8753], 
+Teacher AUC = [0.8803]
+RICORD: Student mAUC = 0.8753, Teacher mAUC = 0.8803
+Omni-pretraining stage:
+Epoch 0120:
+RICORD Validation Loss = 0.93136:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.861], 
+Teacher AUC = [0.8774]
+RICORD: Student mAUC = 0.8610, Teacher mAUC = 0.8774
+Omni-pretraining stage:
+Epoch 0130:
+RICORD Validation Loss = 1.04522:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8546], 
+Teacher AUC = [0.8717]
+RICORD: Student mAUC = 0.8546, Teacher mAUC = 0.8717
+Omni-pretraining stage:
+Epoch 0140:
+RICORD Validation Loss = 1.09344:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8539], 
+Teacher AUC = [0.871]
+RICORD: Student mAUC = 0.8539, Teacher mAUC = 0.8710
+Omni-pretraining stage:
+Epoch 0150:
+RICORD Validation Loss = 1.09631:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8603], 
+Teacher AUC = [0.8674]
+RICORD: Student mAUC = 0.8603, Teacher mAUC = 0.8674
+Omni-pretraining stage:
+Epoch 0160:
+RICORD Validation Loss = 1.07764:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8624], 
+Teacher AUC = [0.8653]
+RICORD: Student mAUC = 0.8624, Teacher mAUC = 0.8653
+Omni-pretraining stage:
+Epoch 0170:
+RICORD Validation Loss = 1.05865:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8624], 
+Teacher AUC = [0.8646]
+RICORD: Student mAUC = 0.8624, Teacher mAUC = 0.8646
+Omni-pretraining stage:
+Epoch 0180:
+RICORD Validation Loss = 1.05319:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8674], 
+Teacher AUC = [0.8646]
+RICORD: Student mAUC = 0.8674, Teacher mAUC = 0.8646
+Omni-pretraining stage:
+Epoch 0190:
+RICORD Validation Loss = 1.04116:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8674], 
+Teacher AUC = [0.8646]
+RICORD: Student mAUC = 0.8674, Teacher mAUC = 0.8646
+Omni-pretraining stage:
+Epoch 0199:
+RICORD Validation Loss = 1.04734:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8681], 
+Teacher AUC = [0.8646]
+RICORD: Student mAUC = 0.8681, Teacher mAUC = 0.8646
+Omni-pretraining stage: 
+Student meanAUC = 
+[[0.6828]
+ [0.7805]
+ [0.8182]
+ [0.8489]
+ [0.9052]
+ [0.8831]
+ [0.8838]
+ [0.8411]
+ [0.8817]
+ [0.866 ]
+ [0.8703]
+ [0.8753]
+ [0.861 ]
+ [0.8546]
+ [0.8539]
+ [0.8603]
+ [0.8624]
+ [0.8624]
+ [0.8674]
+ [0.8674]
+ [0.8681]] 
+Teacher meanAUC = 
+[[0.598 ]
+ [0.7748]
+ [0.7684]
+ [0.8339]
+ [0.8639]
+ [0.8681]
+ [0.8795]
+ [0.8838]
+ [0.876 ]
+ [0.8795]
+ [0.886 ]
+ [0.8803]
+ [0.8774]
+ [0.8717]
+ [0.871 ]
+ [0.8674]
+ [0.8653]
+ [0.8646]
+ [0.8646]
+ [0.8646]
+ [0.8646]]

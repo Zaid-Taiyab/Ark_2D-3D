@@ -1,0 +1,339 @@
+Omni-pretraining stage:
+Epoch 0000:
+RICORD Validation Loss = 0.69641:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.3863], 
+Teacher AUC = [0.2894]
+RICORD: Student mAUC = 0.3863, Teacher mAUC = 0.2894
+VinDrCXR Validation Loss = 0.69372:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.4065	0.6365	0.4849	0.4724	0.6006	0.3494], 
+Teacher AUC = [0.5763	0.3845	0.415 	0.5586	0.3927	0.4805]
+VinDrCXR: Student mAUC = 0.4917, Teacher mAUC = 0.4679
+Omni-pretraining stage:
+Epoch 0010:
+RICORD Validation Loss = 0.55179:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8061], 
+Teacher AUC = [0.7577]
+RICORD: Student mAUC = 0.8061, Teacher mAUC = 0.7577
+VinDrCXR Validation Loss = 0.31751:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.8458	0.7178	0.8197	0.7672	0.8282	0.865 ], 
+Teacher AUC = [0.8347	0.7312	0.8221	0.7509	0.8387	0.8732]
+VinDrCXR: Student mAUC = 0.8073, Teacher mAUC = 0.8084
+Omni-pretraining stage:
+Epoch 0020:
+RICORD Validation Loss = 0.48272:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8539], 
+Teacher AUC = [0.8361]
+RICORD: Student mAUC = 0.8539, Teacher mAUC = 0.8361
+VinDrCXR Validation Loss = 0.29282:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9025	0.7634	0.8718	0.845 	0.851 	0.8941], 
+Teacher AUC = [0.8845	0.7601	0.868 	0.8315	0.854 	0.8979]
+VinDrCXR: Student mAUC = 0.8546, Teacher mAUC = 0.8493
+Omni-pretraining stage:
+Epoch 0030:
+RICORD Validation Loss = 0.48970:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8781], 
+Teacher AUC = [0.8596]
+RICORD: Student mAUC = 0.8781, Teacher mAUC = 0.8596
+VinDrCXR Validation Loss = 0.26555:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9266	0.7941	0.8859	0.8909	0.851 	0.8985], 
+Teacher AUC = [0.9212	0.7858	0.8859	0.8745	0.8569	0.903 ]
+VinDrCXR: Student mAUC = 0.8745, Teacher mAUC = 0.8712
+Omni-pretraining stage:
+Epoch 0040:
+RICORD Validation Loss = 0.45680:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.876], 
+Teacher AUC = [0.8738]
+RICORD: Student mAUC = 0.8760, Teacher mAUC = 0.8738
+VinDrCXR Validation Loss = 0.28069:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9477	0.8092	0.8922	0.9012	0.8459	0.8948], 
+Teacher AUC = [0.9396	0.8061	0.8951	0.8945	0.8553	0.904 ]
+VinDrCXR: Student mAUC = 0.8818, Teacher mAUC = 0.8825
+Omni-pretraining stage:
+Epoch 0050:
+RICORD Validation Loss = 0.54974:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8717], 
+Teacher AUC = [0.8717]
+RICORD: Student mAUC = 0.8717, Teacher mAUC = 0.8717
+VinDrCXR Validation Loss = 0.32472:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9395	0.8341	0.8927	0.8978	0.8376	0.8902], 
+Teacher AUC = [0.9463	0.8315	0.9047	0.9105	0.8545	0.9056]
+VinDrCXR: Student mAUC = 0.8820, Teacher mAUC = 0.8922
+Omni-pretraining stage:
+Epoch 0060:
+RICORD Validation Loss = 0.48706:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.9059], 
+Teacher AUC = [0.8788]
+RICORD: Student mAUC = 0.9059, Teacher mAUC = 0.8788
+VinDrCXR Validation Loss = 0.29374:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9454	0.8591	0.9089	0.9162	0.8374	0.8938], 
+Teacher AUC = [0.9509	0.8528	0.9105	0.9154	0.852 	0.9059]
+VinDrCXR: Student mAUC = 0.8935, Teacher mAUC = 0.8979
+Omni-pretraining stage:
+Epoch 0070:
+RICORD Validation Loss = 0.55364:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8924], 
+Teacher AUC = [0.8852]
+RICORD: Student mAUC = 0.8924, Teacher mAUC = 0.8852
+VinDrCXR Validation Loss = 0.27841:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9617	0.8849	0.9183	0.9208	0.8458	0.9021], 
+Teacher AUC = [0.9567	0.8722	0.9148	0.9221	0.8527	0.9068]
+VinDrCXR: Student mAUC = 0.9056, Teacher mAUC = 0.9042
+Omni-pretraining stage:
+Epoch 0080:
+RICORD Validation Loss = 0.73699:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8995], 
+Teacher AUC = [0.9038]
+RICORD: Student mAUC = 0.8995, Teacher mAUC = 0.9038
+VinDrCXR Validation Loss = 0.27693:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9592	0.8866	0.9132	0.9241	0.8531	0.9063], 
+Teacher AUC = [0.958 	0.8804	0.9131	0.9223	0.8509	0.9043]
+VinDrCXR: Student mAUC = 0.9071, Teacher mAUC = 0.9048
+Omni-pretraining stage:
+Epoch 0090:
+RICORD Validation Loss = 0.77414:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8582], 
+Teacher AUC = [0.8902]
+RICORD: Student mAUC = 0.8582, Teacher mAUC = 0.8902
+VinDrCXR Validation Loss = 0.27376:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9621	0.8987	0.9146	0.9241	0.8497	0.9023], 
+Teacher AUC = [0.9593	0.8897	0.9146	0.924 	0.8515	0.9042]
+VinDrCXR: Student mAUC = 0.9086, Teacher mAUC = 0.9072
+Omni-pretraining stage:
+Epoch 0100:
+RICORD Validation Loss = 0.63987:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.9173], 
+Teacher AUC = [0.9009]
+RICORD: Student mAUC = 0.9173, Teacher mAUC = 0.9009
+VinDrCXR Validation Loss = 0.28288:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9551	0.8926	0.9153	0.9195	0.848 	0.898 ], 
+Teacher AUC = [0.9587	0.8933	0.9168	0.925 	0.848 	0.9025]
+VinDrCXR: Student mAUC = 0.9047, Teacher mAUC = 0.9074
+Omni-pretraining stage:
+Epoch 0110:
+RICORD Validation Loss = 0.53764:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8938], 
+Teacher AUC = [0.8917]
+RICORD: Student mAUC = 0.8938, Teacher mAUC = 0.8917
+VinDrCXR Validation Loss = 0.28670:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9591	0.8988	0.9123	0.9177	0.8507	0.9025], 
+Teacher AUC = [0.9602	0.8957	0.9168	0.9233	0.8476	0.9016]
+VinDrCXR: Student mAUC = 0.9069, Teacher mAUC = 0.9075
+Omni-pretraining stage:
+Epoch 0120:
+RICORD Validation Loss = 0.53308:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.9081], 
+Teacher AUC = [0.8895]
+RICORD: Student mAUC = 0.9081, Teacher mAUC = 0.8895
+VinDrCXR Validation Loss = 0.27607:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9615	0.9054	0.9203	0.9253	0.8443	0.9016], 
+Teacher AUC = [0.959 	0.8949	0.9153	0.9222	0.845 	0.8988]
+VinDrCXR: Student mAUC = 0.9097, Teacher mAUC = 0.9059
+Omni-pretraining stage:
+Epoch 0130:
+RICORD Validation Loss = 0.53232:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8795], 
+Teacher AUC = [0.8867]
+RICORD: Student mAUC = 0.8795, Teacher mAUC = 0.8867
+VinDrCXR Validation Loss = 0.27046:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9647	0.9017	0.9274	0.9307	0.8515	0.9079], 
+Teacher AUC = [0.9593	0.8978	0.9175	0.9241	0.8449	0.8996]
+VinDrCXR: Student mAUC = 0.9140, Teacher mAUC = 0.9072
+Omni-pretraining stage:
+Epoch 0140:
+RICORD Validation Loss = 0.69001:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8753], 
+Teacher AUC = [0.8845]
+RICORD: Student mAUC = 0.8753, Teacher mAUC = 0.8845
+VinDrCXR Validation Loss = 0.28293:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9581	0.8999	0.9171	0.9212	0.8451	0.8995], 
+Teacher AUC = [0.9587	0.8982	0.9174	0.924 	0.8444	0.8991]
+VinDrCXR: Student mAUC = 0.9068, Teacher mAUC = 0.9070
+Omni-pretraining stage:
+Epoch 0150:
+RICORD Validation Loss = 0.76048:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8746], 
+Teacher AUC = [0.8824]
+RICORD: Student mAUC = 0.8746, Teacher mAUC = 0.8824
+VinDrCXR Validation Loss = 0.29114:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9557	0.8929	0.9143	0.9221	0.8386	0.8938], 
+Teacher AUC = [0.958 	0.8978	0.917 	0.9231	0.8439	0.8984]
+VinDrCXR: Student mAUC = 0.9029, Teacher mAUC = 0.9064
+Omni-pretraining stage:
+Epoch 0160:
+RICORD Validation Loss = 0.62069:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8874], 
+Teacher AUC = [0.8845]
+RICORD: Student mAUC = 0.8874, Teacher mAUC = 0.8845
+VinDrCXR Validation Loss = 0.28653:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9567	0.8929	0.915 	0.922 	0.8416	0.8952], 
+Teacher AUC = [0.9578	0.8972	0.9167	0.9228	0.8434	0.8978]
+VinDrCXR: Student mAUC = 0.9039, Teacher mAUC = 0.9059
+Omni-pretraining stage:
+Epoch 0170:
+RICORD Validation Loss = 0.60220:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8967], 
+Teacher AUC = [0.8845]
+RICORD: Student mAUC = 0.8967, Teacher mAUC = 0.8845
+VinDrCXR Validation Loss = 0.28551:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9558	0.8949	0.9154	0.9225	0.8419	0.8958], 
+Teacher AUC = [0.9576	0.8971	0.9166	0.9227	0.8432	0.8976]
+VinDrCXR: Student mAUC = 0.9044, Teacher mAUC = 0.9058
+Omni-pretraining stage:
+Epoch 0180:
+RICORD Validation Loss = 0.66814:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.886], 
+Teacher AUC = [0.886]
+RICORD: Student mAUC = 0.8860, Teacher mAUC = 0.8860
+VinDrCXR Validation Loss = 0.28588:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9567	0.8953	0.9164	0.9226	0.842 	0.8964], 
+Teacher AUC = [0.9575	0.8969	0.9165	0.9226	0.8431	0.8975]
+VinDrCXR: Student mAUC = 0.9049, Teacher mAUC = 0.9057
+Omni-pretraining stage:
+Epoch 0190:
+RICORD Validation Loss = 0.66712:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8867], 
+Teacher AUC = [0.886]
+RICORD: Student mAUC = 0.8867, Teacher mAUC = 0.8860
+VinDrCXR Validation Loss = 0.28947:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9554	0.8943	0.9145	0.9209	0.8403	0.8945], 
+Teacher AUC = [0.9575	0.8968	0.9165	0.9226	0.843 	0.8975]
+VinDrCXR: Student mAUC = 0.9033, Teacher mAUC = 0.9056
+Omni-pretraining stage:
+Epoch 0199:
+RICORD Validation Loss = 0.65653:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8881], 
+Teacher AUC = [0.886]
+RICORD: Student mAUC = 0.8881, Teacher mAUC = 0.8860
+VinDrCXR Validation Loss = 0.28846:
+VinDrCXR Disease = ['PE', 'Lung tumor', 'Pneumonia', 'Tuberculosis', 'Other diseases', 'No finding']
+
+VinDrCXR: Student AUC = [0.9556	0.8945	0.9151	0.9214	0.8404	0.8947], 
+Teacher AUC = [0.9575	0.8968	0.9165	0.9226	0.843 	0.8975]
+VinDrCXR: Student mAUC = 0.9036, Teacher mAUC = 0.9056
+Omni-pretraining stage: 
+Student meanAUC = 
+[[0.3863	0.4917]
+ [0.8061	0.8073]
+ [0.8539	0.8546]
+ [0.8781	0.8745]
+ [0.876 	0.8818]
+ [0.8717	0.882 ]
+ [0.9059	0.8935]
+ [0.8924	0.9056]
+ [0.8995	0.9071]
+ [0.8582	0.9086]
+ [0.9173	0.9047]
+ [0.8938	0.9069]
+ [0.9081	0.9097]
+ [0.8795	0.914 ]
+ [0.8753	0.9068]
+ [0.8746	0.9029]
+ [0.8874	0.9039]
+ [0.8967	0.9044]
+ [0.886 	0.9049]
+ [0.8867	0.9033]
+ [0.8881	0.9036]] 
+Teacher meanAUC = 
+[[0.2894	0.4679]
+ [0.7577	0.8084]
+ [0.8361	0.8493]
+ [0.8596	0.8712]
+ [0.8738	0.8825]
+ [0.8717	0.8922]
+ [0.8788	0.8979]
+ [0.8852	0.9042]
+ [0.9038	0.9048]
+ [0.8902	0.9072]
+ [0.9009	0.9074]
+ [0.8917	0.9075]
+ [0.8895	0.9059]
+ [0.8867	0.9072]
+ [0.8845	0.907 ]
+ [0.8824	0.9064]
+ [0.8845	0.9059]
+ [0.8845	0.9058]
+ [0.886 	0.9057]
+ [0.886 	0.9056]
+ [0.886 	0.9056]]

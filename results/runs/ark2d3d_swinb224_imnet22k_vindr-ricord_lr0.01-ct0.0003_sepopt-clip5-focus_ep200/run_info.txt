@@ -1,0 +1,6 @@
+=== 2026-11-02 14:27:17  job 336377  restart 0  host sg038  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 849373a  uncommitted files: 5
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-11-03 00:50:14  job 336377  restart 1  host sg010  peak_lr 0.01 (CT x0.03)
+  git: switchable-3d 849373a  uncommitted files: 5
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB

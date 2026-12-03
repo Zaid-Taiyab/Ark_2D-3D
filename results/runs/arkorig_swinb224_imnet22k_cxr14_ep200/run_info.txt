@@ -1,0 +1,35 @@
+=== 2026-10-11 01:19:38  job 65572357  restart 0  host sg013
+  ea619591470d6e3b33eefbb1c44ebde6  main_ark.py
+  f25ff3af40de8cc6f8dd0c9614d0a327  engine.py
+  1fcfb67d700f53242a4e3c64a355a7df  models.py
+  8984f5f662e1db1ddb395db707f7089c  trainer.py
+  5e59b939949056f2c7c9e6a72859b4e1  dataloader.py
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-10-11 09:09:23  job 65572357  restart 2  host sg010
+  ea619591470d6e3b33eefbb1c44ebde6  main_ark.py
+  f25ff3af40de8cc6f8dd0c9614d0a327  engine.py
+  1fcfb67d700f53242a4e3c64a355a7df  models.py
+  8984f5f662e1db1ddb395db707f7089c  trainer.py
+  5e59b939949056f2c7c9e6a72859b4e1  dataloader.py
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-10-11 17:02:52  job 65572357  restart 6  host sg003
+  ea619591470d6e3b33eefbb1c44ebde6  main_ark.py
+  f25ff3af40de8cc6f8dd0c9614d0a327  engine.py
+  1fcfb67d700f53242a4e3c64a355a7df  models.py
+  8984f5f662e1db1ddb395db707f7089c  trainer.py
+  5e59b939949056f2c7c9e6a72859b4e1  dataloader.py
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-10-16 19:50:52  job 65572357  restart 7  host sg043
+  ea619591470d6e3b33eefbb1c44ebde6  main_ark.py
+  f25ff3af40de8cc6f8dd0c9614d0a327  engine.py
+  1fcfb67d700f53242a4e3c64a355a7df  models.py
+  8984f5f662e1db1ddb395db707f7089c  trainer.py
+  5e59b939949056f2c7c9e6a72859b4e1  dataloader.py
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB
+=== 2026-10-19 05:30:34  job 65572357  restart 8  host sg006
+  ea619591470d6e3b33eefbb1c44ebde6  main_ark.py
+  f25ff3af40de8cc6f8dd0c9614d0a327  engine.py
+  1fcfb67d700f53242a4e3c64a355a7df  models.py
+  8984f5f662e1db1ddb395db707f7089c  trainer.py
+  5e59b939949056f2c7c9e6a72859b4e1  dataloader.py
+env: python 3.10.8 | torch 1.13.1 | cuda 11.6 | timm 0.5.4 | torch from /opt/conda/lib/python3.10/site-packages/torch/__init__.py | gpu NVIDIA A100-SXM4-80GB

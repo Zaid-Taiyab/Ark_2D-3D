@@ -1,0 +1,12 @@
+Omni-pretraining stage:
+Epoch 0000:
+RICORD Validation Loss = 0.71447:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.5517], 
+Teacher AUC = [0.536]
+RICORD: Student mAUC = 0.5517, Teacher mAUC = 0.5360
+Omni-pretraining stage:
+Epoch 0010:
+RICORD Validation Loss = nan:
+RICORD Disease = ['COVID-19']

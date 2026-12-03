@@ -1,0 +1,339 @@
+Omni-pretraining stage:
+Epoch 0000:
+RICORD Validation Loss = 0.70172:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.4882], 
+Teacher AUC = [0.402]
+RICORD: Student mAUC = 0.4882, Teacher mAUC = 0.4020
+LUNA16 Validation Loss = 0.69760:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6371	0.6076	0.4066], 
+Teacher AUC = [0.4544	0.5488	0.6978]
+LUNA16: Student mAUC = 0.5504, Teacher mAUC = 0.5670
+Omni-pretraining stage:
+Epoch 0010:
+RICORD Validation Loss = 0.55464:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8168], 
+Teacher AUC = [0.7947]
+RICORD: Student mAUC = 0.8168, Teacher mAUC = 0.7947
+LUNA16 Validation Loss = 0.59968:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6258	0.6664	0.6588], 
+Teacher AUC = [0.6299	0.6785	0.6639]
+LUNA16: Student mAUC = 0.6503, Teacher mAUC = 0.6574
+Omni-pretraining stage:
+Epoch 0020:
+RICORD Validation Loss = 2.10811:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.6137], 
+Teacher AUC = [0.7983]
+RICORD: Student mAUC = 0.6137, Teacher mAUC = 0.7983
+LUNA16 Validation Loss = 0.60128:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6288	0.6615	0.6659], 
+Teacher AUC = [0.6417	0.6871	0.6972]
+LUNA16: Student mAUC = 0.6521, Teacher mAUC = 0.6754
+Omni-pretraining stage:
+Epoch 0030:
+RICORD Validation Loss = 0.72777:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.7755], 
+Teacher AUC = [0.7427]
+RICORD: Student mAUC = 0.7755, Teacher mAUC = 0.7427
+LUNA16 Validation Loss = 0.60029:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6308	0.6893	0.6763], 
+Teacher AUC = [0.6507	0.6832	0.6725]
+LUNA16: Student mAUC = 0.6655, Teacher mAUC = 0.6688
+Omni-pretraining stage:
+Epoch 0040:
+RICORD Validation Loss = 1.09521:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.7655], 
+Teacher AUC = [0.8475]
+RICORD: Student mAUC = 0.7655, Teacher mAUC = 0.8475
+LUNA16 Validation Loss = 0.63582:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6681	0.7184	0.7084], 
+Teacher AUC = [0.6533	0.7002	0.6938]
+LUNA16: Student mAUC = 0.6983, Teacher mAUC = 0.6824
+Omni-pretraining stage:
+Epoch 0050:
+RICORD Validation Loss = 0.88654:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8817], 
+Teacher AUC = [0.8639]
+RICORD: Student mAUC = 0.8817, Teacher mAUC = 0.8639
+LUNA16 Validation Loss = 0.74586:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6377	0.6844	0.6913], 
+Teacher AUC = [0.634 	0.6897	0.692 ]
+LUNA16: Student mAUC = 0.6711, Teacher mAUC = 0.6719
+Omni-pretraining stage:
+Epoch 0060:
+RICORD Validation Loss = 0.94198:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8204], 
+Teacher AUC = [0.8425]
+RICORD: Student mAUC = 0.8204, Teacher mAUC = 0.8425
+LUNA16 Validation Loss = 0.92926:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6025	0.653 	0.6397], 
+Teacher AUC = [0.6257	0.6732	0.6677]
+LUNA16: Student mAUC = 0.6317, Teacher mAUC = 0.6555
+Omni-pretraining stage:
+Epoch 0070:
+RICORD Validation Loss = 1.18094:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8517], 
+Teacher AUC = [0.8389]
+RICORD: Student mAUC = 0.8517, Teacher mAUC = 0.8389
+LUNA16 Validation Loss = 1.18415:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6345	0.6528	0.6777], 
+Teacher AUC = [0.6313	0.6704	0.6631]
+LUNA16: Student mAUC = 0.6550, Teacher mAUC = 0.6549
+Omni-pretraining stage:
+Epoch 0080:
+RICORD Validation Loss = 1.09144:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8475], 
+Teacher AUC = [0.856]
+RICORD: Student mAUC = 0.8475, Teacher mAUC = 0.8560
+LUNA16 Validation Loss = 1.38630:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6466	0.6914	0.7259], 
+Teacher AUC = [0.6459	0.7   	0.7102]
+LUNA16: Student mAUC = 0.6880, Teacher mAUC = 0.6854
+Omni-pretraining stage:
+Epoch 0090:
+RICORD Validation Loss = 1.31149:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8418], 
+Teacher AUC = [0.8525]
+RICORD: Student mAUC = 0.8418, Teacher mAUC = 0.8525
+LUNA16 Validation Loss = 1.63064:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6611	0.719 	0.7153], 
+Teacher AUC = [0.6569	0.7078	0.7248]
+LUNA16: Student mAUC = 0.6984, Teacher mAUC = 0.6965
+Omni-pretraining stage:
+Epoch 0100:
+RICORD Validation Loss = 1.37441:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8382], 
+Teacher AUC = [0.8567]
+RICORD: Student mAUC = 0.8382, Teacher mAUC = 0.8567
+LUNA16 Validation Loss = 1.86293:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6382	0.6987	0.7276], 
+Teacher AUC = [0.6559	0.7077	0.7305]
+LUNA16: Student mAUC = 0.6882, Teacher mAUC = 0.6980
+Omni-pretraining stage:
+Epoch 0110:
+RICORD Validation Loss = 1.48809:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8453], 
+Teacher AUC = [0.8489]
+RICORD: Student mAUC = 0.8453, Teacher mAUC = 0.8489
+LUNA16 Validation Loss = 1.81295:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6687	0.6969	0.7115], 
+Teacher AUC = [0.6551	0.7022	0.7297]
+LUNA16: Student mAUC = 0.6923, Teacher mAUC = 0.6957
+Omni-pretraining stage:
+Epoch 0120:
+RICORD Validation Loss = 1.41479:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8332], 
+Teacher AUC = [0.8425]
+RICORD: Student mAUC = 0.8332, Teacher mAUC = 0.8425
+LUNA16 Validation Loss = 1.93847:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6547	0.6975	0.7382], 
+Teacher AUC = [0.6567	0.7036	0.7303]
+LUNA16: Student mAUC = 0.6968, Teacher mAUC = 0.6969
+Omni-pretraining stage:
+Epoch 0130:
+RICORD Validation Loss = 1.35406:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.851], 
+Teacher AUC = [0.8468]
+RICORD: Student mAUC = 0.8510, Teacher mAUC = 0.8468
+LUNA16 Validation Loss = 2.03189:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6539	0.7004	0.7267], 
+Teacher AUC = [0.6531	0.7016	0.7283]
+LUNA16: Student mAUC = 0.6937, Teacher mAUC = 0.6943
+Omni-pretraining stage:
+Epoch 0140:
+RICORD Validation Loss = 1.39582:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8453], 
+Teacher AUC = [0.8468]
+RICORD: Student mAUC = 0.8453, Teacher mAUC = 0.8468
+LUNA16 Validation Loss = 2.14928:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6549	0.7002	0.7231], 
+Teacher AUC = [0.6531	0.6992	0.7281]
+LUNA16: Student mAUC = 0.6928, Teacher mAUC = 0.6934
+Omni-pretraining stage:
+Epoch 0150:
+RICORD Validation Loss = 1.41639:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8346], 
+Teacher AUC = [0.8468]
+RICORD: Student mAUC = 0.8346, Teacher mAUC = 0.8468
+LUNA16 Validation Loss = 2.12269:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6532	0.7012	0.735 ], 
+Teacher AUC = [0.654 	0.6994	0.7296]
+LUNA16: Student mAUC = 0.6965, Teacher mAUC = 0.6943
+Omni-pretraining stage:
+Epoch 0160:
+RICORD Validation Loss = 1.38939:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8361], 
+Teacher AUC = [0.8425]
+RICORD: Student mAUC = 0.8361, Teacher mAUC = 0.8425
+LUNA16 Validation Loss = 2.12296:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6619	0.7026	0.7366], 
+Teacher AUC = [0.6552	0.7001	0.7309]
+LUNA16: Student mAUC = 0.7004, Teacher mAUC = 0.6954
+Omni-pretraining stage:
+Epoch 0170:
+RICORD Validation Loss = 1.35026:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8378], 
+Teacher AUC = [0.8411]
+RICORD: Student mAUC = 0.8378, Teacher mAUC = 0.8411
+LUNA16 Validation Loss = 2.11946:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6602	0.7039	0.7328], 
+Teacher AUC = [0.6549	0.7004	0.7317]
+LUNA16: Student mAUC = 0.6990, Teacher mAUC = 0.6957
+Omni-pretraining stage:
+Epoch 0180:
+RICORD Validation Loss = 1.37321:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8389], 
+Teacher AUC = [0.8411]
+RICORD: Student mAUC = 0.8389, Teacher mAUC = 0.8411
+LUNA16 Validation Loss = 2.14693:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6548	0.6975	0.7261], 
+Teacher AUC = [0.6551	0.7006	0.7316]
+LUNA16: Student mAUC = 0.6928, Teacher mAUC = 0.6958
+Omni-pretraining stage:
+Epoch 0190:
+RICORD Validation Loss = 1.37330:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8375], 
+Teacher AUC = [0.8411]
+RICORD: Student mAUC = 0.8375, Teacher mAUC = 0.8411
+LUNA16 Validation Loss = 2.13923:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6554	0.6968	0.7246], 
+Teacher AUC = [0.6549	0.7007	0.7319]
+LUNA16: Student mAUC = 0.6923, Teacher mAUC = 0.6959
+Omni-pretraining stage:
+Epoch 0199:
+RICORD Validation Loss = 1.37524:
+RICORD Disease = ['COVID-19']
+
+RICORD: Student AUC = [0.8361], 
+Teacher AUC = [0.8411]
+RICORD: Student mAUC = 0.8361, Teacher mAUC = 0.8411
+LUNA16 Validation Loss = 2.14382:
+LUNA16 Disease = ['nodule_any', 'nodule_ge6mm', 'nodule_ge10mm']
+
+LUNA16: Student AUC = [0.6542	0.6965	0.7229], 
+Teacher AUC = [0.6548	0.7006	0.7318]
+LUNA16: Student mAUC = 0.6912, Teacher mAUC = 0.6958
+Omni-pretraining stage: 
+Student meanAUC = 
+[[0.4882	0.5504]
+ [0.8168	0.6503]
+ [0.6137	0.6521]
+ [0.7755	0.6655]
+ [0.7655	0.6983]
+ [0.8817	0.6711]
+ [0.8204	0.6317]
+ [0.8517	0.655 ]
+ [0.8475	0.688 ]
+ [0.8418	0.6984]
+ [0.8382	0.6882]
+ [0.8453	0.6923]
+ [0.8332	0.6968]
+ [0.851 	0.6937]
+ [0.8453	0.6928]
+ [0.8346	0.6965]
+ [0.8361	0.7004]
+ [0.8378	0.699 ]
+ [0.8389	0.6928]
+ [0.8375	0.6923]
+ [0.8361	0.6912]] 
+Teacher meanAUC = 
+[[0.402 	0.567 ]
+ [0.7947	0.6574]
+ [0.7983	0.6754]
+ [0.7427	0.6688]
+ [0.8475	0.6824]
+ [0.8639	0.6719]
+ [0.8425	0.6555]
+ [0.8389	0.6549]
+ [0.856 	0.6854]
+ [0.8525	0.6965]
+ [0.8567	0.698 ]
+ [0.8489	0.6957]
+ [0.8425	0.6969]
+ [0.8468	0.6943]
+ [0.8468	0.6934]
+ [0.8468	0.6943]
+ [0.8425	0.6954]
+ [0.8411	0.6957]
+ [0.8411	0.6958]
+ [0.8411	0.6959]
+ [0.8411	0.6958]]
