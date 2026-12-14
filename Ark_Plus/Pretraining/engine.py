@@ -15,7 +15,7 @@ from sklearn.metrics import accuracy_score
 
 import torch
 import torch.backends.cudnn as cudnn
-from torch.utils.data import DataLoader
+from torch.utils.data import DataLoader, RandomSampler
 #from torch.optim.lr_scheduler import ReduceLROnPlateau
 from trainer import train_one_epoch, test_classification, evaluate, train_one_epoch_interleaved
 #import segmentation_models_pytorch as smp
@@ -36,6 +36,11 @@ sys.setrecursionlimit(40000)
 def omni_engine(args, model_path, output_path, dataset_list, datasets_config, dataset_train_list, dataset_val_list, dataset_test_list):
     device = torch.device(args.device)
     cudnn.benchmark = True
+    _seed = os.environ.get('ARK_SEED')
+    if _seed not in (None, ''):
+        import random as _random
+        _random.seed(int(_seed)); np.random.seed(int(_seed)); torch.manual_seed(int(_seed)); torch.cuda.manual_seed_all(int(_seed))
+        print('[seed] ARK_SEED = {} (python, numpy, torch, cuda)'.format(_seed))
 
     # logs
     exp = 'Ark_Plus'
@@ -58,8 +63,16 @@ def omni_engine(args, model_path, output_path, dataset_list, datasets_config, da
     bs_list = [datasets_config[d].get('batch_size', args.batch_size) for d in dataset_list]
     data_loader_list_train = []
     for k, d in enumerate(dataset_train_list):
-        data_loader_list_train.append(DataLoader(dataset=d, batch_size=bs_list[k], shuffle=True,
-                                        num_workers=args.workers, pin_memory=True))
+        _cap = datasets_config[dataset_list[k]].get('batches_per_epoch')
+        if _cap and int(_cap) * bs_list[k] < len(d):
+            _sampler = RandomSampler(d, replacement=False, num_samples=int(_cap) * bs_list[k])
+            data_loader_list_train.append(DataLoader(dataset=d, batch_size=bs_list[k], sampler=_sampler,
+                                            num_workers=args.workers, pin_memory=True))
+            print('[cap] {}: {} of {} training samples per epoch ({} batches), a new random subset each epoch'.format(
+                dataset_list[k], int(_cap) * bs_list[k], len(d), int(_cap)))
+        else:
+            data_loader_list_train.append(DataLoader(dataset=d, batch_size=bs_list[k], shuffle=True,
+                                            num_workers=args.workers, pin_memory=True))
     data_loader_list_val = []
     for k, dv in enumerate(dataset_val_list):
         data_loader_list_val.append(DataLoader(dataset=dv, batch_size=bs_list[k], shuffle=False,
