@@ -27,6 +27,48 @@ import numpy as np
 import prep_ctrate as pc     # init / work / load_hu_zyx / process_hu (tested on CT-RATE)
 
 LABELS = ["pe_positive", "pe_acute", "pe_subsegmentalonly"]
+_ORIG_LOAD = pc.load_hu_zyx
+
+
+def load_hu_zyx_inspect(path, m, cfg):
+    """prep_ctrate's loader, plus two INSPECT special cases:
+    * 4D files (x, y, z, 2): two volumes stored together -> the first one is used
+    * a damaged affine (orientation matrix unusable): INSPECT's standard LAS layout is assumed
+      (every other INSPECT volume is LAS), converted exactly as the canonical path does (flip x, then z,y,x)"""
+    import nibabel as nib
+    img = nib.load(path)
+    try:
+        aff = np.asarray(img.affine, dtype=float)
+        nib.aff2axcodes(aff)
+        affine_ok = bool(np.all(np.isfinite(aff))) and abs(np.linalg.det(aff[:3, :3])) > 1e-9
+    except Exception:
+        affine_ok = False
+    if len(img.shape) == 3 and affine_ok:
+        return _ORIG_LOAD(path, m, cfg)
+    data = np.asarray(img.dataobj)
+    note = []
+    if data.ndim == 4:
+        note.append(f"4D {tuple(data.shape)}: used volume 1 of {data.shape[3]}")
+        data = data[..., 0]
+    zooms = [float(z) for z in img.header.get_zooms()[:3]]
+    if affine_ok:
+        can = nib.as_closest_canonical(nib.Nifti1Image(data, aff))
+        arr = np.asarray(can.dataobj, dtype=np.float32).transpose(2, 1, 0)
+        zx, zy, zz = [float(z) for z in can.header.get_zooms()[:3]]
+        spacing, orient = (zz, zy, zx), "header"
+    else:
+        arr = np.ascontiguousarray(np.flip(data, 0).astype(np.float32).transpose(2, 1, 0))
+        spacing, orient = (zooms[2], zooms[1], zooms[0]), "assumed LAS (damaged affine)"
+        note.append("damaged affine: assumed LAS")
+    p1 = float(np.percentile(arr[::4, ::4, ::4], 1))
+    hu = arr if p1 < -500 else arr * m["slope"] + m["inter"]
+    info = {"raw_shape": tuple(img.shape), "hdr_zooms": tuple(round(z, 3) for z in zooms), "orient": orient,
+            "hu": f"{'as stored' if p1 < -500 else 'shifted by intercept'} (p1={p1:.0f})", "special": "; ".join(note),
+            "hu_p1_p99": tuple(round(float(v)) for v in np.percentile(hu[::4, ::4, ::4], (1, 99)))}
+    return hu, spacing, info
+
+
+pc.load_hu_zyx = load_hu_zyx_inspect     # used by pc.work in the worker processes (fork)
 
 
 def read_tsv(path):
@@ -143,6 +185,7 @@ def main():
     p.add_argument("--drr_px", type=int, default=512)
     p.add_argument("--lists_only", action="store_true")
     p.add_argument("--dry_run", action="store_true", help="tables and file matching only; process nothing")
+    p.add_argument("--only", default="", help="file with image_ids (e.g. failed.txt): previews/processing of just these")
     cfg = p.parse_args()
     cfg.fov = tuple(float(v) for v in cfg.fov.split(","))
     cfg.shape = tuple(int(v) for v in cfg.shape.split(","))
@@ -165,7 +208,13 @@ def main():
     if cfg.lists_only:
         write_lists(cfg.out, table, names)
         return
-    if cfg.inspect:
+    if cfg.only:
+        wanted = {l.strip() for l in open(cfg.only) if l.strip()}
+        names = [n for n in names if n in wanted]
+        print(f"[only] {len(names)} of {len(wanted)} listed image_ids are usable")
+        if cfg.inspect:
+            cfg.inspect = len(names)
+    elif cfg.inspect:
         names = [n for n in names if table[n]["split"] == "train"][:cfg.inspect]
     # HU fallback for volumes NOT already in HU (p1 >= -500): stored value - 1024 (the series' usual intercept)
     jobs = [(n, files[n], dict(slope=1.0, inter=-1024.0, sz=1.0, sy=1.0, sx=1.0)) for n in names]
