@@ -40,8 +40,20 @@ def list_files(api, path, cache):
     return files
 
 
-def select(files, n_patients, seed):
-    """One reconstruction (lowest id) per scan, for n_patients randomly chosen patients (0 = all)."""
+def select(files, n_patients, seed, all_recons=False):
+    """One reconstruction (lowest id) per scan, for n_patients randomly chosen patients (0 = all).
+    all_recons=True: every reconstruction of every scan of those patients."""
+    if all_recons:
+        by_patient = {}
+        for f in files:
+            m = NAME_RE.search(f["path"])
+            if m:
+                by_patient.setdefault(m.group(2), []).append(f)
+        patients = sorted(by_patient, key=int)
+        if n_patients and n_patients < len(patients):
+            patients = sorted(random.Random(seed).sample(patients, n_patients), key=int)
+        chosen = [f for pid in patients for f in sorted(by_patient[pid], key=lambda x: x["path"])]
+        return chosen, len(patients)
     best = {}
     for f in files:
         m = NAME_RE.search(f["path"])
@@ -69,6 +81,7 @@ def main():
     p.add_argument("--folders", default="train_fixed,valid_fixed")
     p.add_argument("--workers", type=int, default=8)
     p.add_argument("--dry_run", action="store_true")
+    p.add_argument("--all_recons", action="store_true", help="every reconstruction, not just the lowest id per scan")
     a = p.parse_args()
 
     try:
@@ -85,8 +98,8 @@ def main():
     except Exception as e:
         sys.exit(f"[error] could not list the repo ({e}).\nHave you accepted the CT-RATE terms on huggingface.co "
                  "and run `huggingface-cli login` with a read token?")
-    tr_sel, n_tr = select(tr, a.n_train_patients, a.seed)
-    va_sel, n_va = select(va, a.n_valid_patients, a.seed)
+    tr_sel, n_tr = select(tr, a.n_train_patients, a.seed, a.all_recons)
+    va_sel, n_va = select(va, a.n_valid_patients, a.seed, a.all_recons)
 
     tables = [e.path for e in api.list_repo_tree(REPO, path_in_repo="dataset", recursive=True, repo_type="dataset")
               if e.path.endswith(".csv") and ("metadata" in e.path or "abnormality" in e.path)]
@@ -96,14 +109,18 @@ def main():
     print(f"[select] valid: {n_va} patients, {len(va_sel)} volumes, {gb(va_sel):.0f} GB")
     print(f"[select] tables: {tables}")
     print(f"[select] total download ~{gb(tr_sel) + gb(va_sel):.0f} GB into {a.out}")
-    with open(os.path.join(a.out, "selection.json"), "w") as f:
+    have = lambda x: os.path.exists(os.path.join(a.out, x["path"])) and (not x["size"] or os.path.getsize(os.path.join(a.out, x["path"])) == x["size"])
+    n_have = sum(1 for x in tr_sel + va_sel if have(x))
+    missing = [x for x in tr_sel + va_sel if not have(x)]
+    print(f"[select] already on disk (right size): {n_have} volumes | still to download: {len(missing)} volumes, {gb(missing):.0f} GB")
+    with open(os.path.join(a.out, "selection_allrecons.json" if a.all_recons else "selection.json"), "w") as f:
         json.dump({"seed": a.seed, "n_train_patients": n_tr, "n_valid_patients": n_va,
                    "files": [x["path"] for x in tr_sel + va_sel]}, f)
     if a.dry_run:
         print("[dry run] nothing downloaded; selection saved to selection.json")
         return
 
-    todo = tables + [x["path"] for x in tr_sel + va_sel]
+    todo = tables + [x["path"] for x in missing]
     done = failed = 0
     with ThreadPoolExecutor(a.workers) as ex:
         futs = {ex.submit(hf_hub_download, REPO, path, repo_type="dataset", local_dir=a.out): path for path in todo}
