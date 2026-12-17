@@ -233,9 +233,9 @@ class Stage(nn.Module):
 class UnifiedSwin(nn.Module):
     def __init__(self, embed_dim=128, depths=(2, 2, 18, 2), heads=(4, 8, 16, 32),
                  window2d=7, window_depth=4, patch3d=(4, 4, 4),
-                 merge_depth_3d=(True, True, True), drop_path_rate=0.1, use_checkpoint=True):
+                 merge_depth_3d=(True, True, True), drop_path_rate=0.1, use_checkpoint=True, in_ch3d=1):
         super().__init__()
-        self.patch_embed = SwitchablePatchEmbed(embed_dim, 4, patch3d)
+        self.patch_embed = SwitchablePatchEmbed(embed_dim, 4, patch3d, in_ch3d=in_ch3d)
         dpr = torch.linspace(0, drop_path_rate, sum(depths)).tolist()
         window = (window_depth, window2d, window2d)
         self.layers = nn.ModuleList()
@@ -333,7 +333,9 @@ def load_ark_checkpoint(model, path_or_sd, key="auto", head_map=None):
         if k.startswith("patch_embed.proj."):
             new[k.replace("patch_embed.proj.", "patch_embed.proj2d.")] = v
             if k.endswith("weight"):   # I3D inflation: RGB summed -> 1 channel, spread over depth
-                new["patch_embed.proj3d.weight"] = v.sum(1, keepdim=True).unsqueeze(2).repeat(1, 1, pd, 1, 1) / pd
+                cin = model.patch_embed.proj3d.weight.shape[1]   # 3: keep R,G,B (one per CT window); 1: sum
+                w3 = v if v.shape[1] == cin else v.sum(1, keepdim=True)
+                new["patch_embed.proj3d.weight"] = w3.unsqueeze(2).repeat(1, 1, pd, 1, 1) / pd
             else:
                 new["patch_embed.proj3d.bias"] = v.clone()
             continue

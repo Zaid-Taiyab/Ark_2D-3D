@@ -32,6 +32,13 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ct_utils import resample, center_fit, window_uint8, make_drr, preview_panel  # noqa: E402
 
+
+def store_volume(fixed, mode="uint8"):
+    """uint8: one lung window (old format); hu16: int16 HU clipped to [-1024, 3071] (multi-window loading)."""
+    if mode == "hu16":
+        return np.clip(np.round(fixed), -1024, 3071).astype(np.int16)
+    return window_uint8(fixed)
+
 NAME_RE = re.compile(r"^(train|valid)_(\d+)_([a-z]+)_(\d+)$")
 CFG = None
 
@@ -180,7 +187,7 @@ def work(job):
         if CFG.inspect:
             cv2.imwrite(os.path.join(CFG.out, "inspect", name + ".png"), preview_panel(fixed, drr, target))
             return name, True, info
-        np.save(vol_p, window_uint8(fixed))
+        np.save(vol_p, store_volume(fixed, getattr(CFG, "store", "uint8")))
         cv2.imwrite(drr_p, drr)
         return name, True, info["orient"]
     except Exception:
@@ -261,6 +268,8 @@ def main():
     p.add_argument("--fov", default="360,360,360", help="z,y,x field of view in mm")
     p.add_argument("--shape", default="160,256,256", help="stored z,y,x size")
     p.add_argument("--drr_px", type=int, default=512)
+    p.add_argument("--store", choices=["uint8", "hu16"], default="uint8",
+                   help="uint8: one lung window (old); hu16: int16 HU volumes for multi-window loading")
     p.add_argument("--val_frac", type=float, default=0.05, help="fraction of TRAIN patients held out for val")
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--lists_only", action="store_true", help="just (re)write lists from existing volumes")

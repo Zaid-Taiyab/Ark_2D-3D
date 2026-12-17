@@ -126,7 +126,7 @@ def build_omni_model(args, num_classes_list):
     elif args.model_name in UNIFIED_CFGS: # Swin-B / Swin-L + switchable 2D/3D patch embedding
         model = ArkUnifiedSwin(num_classes_list, args.projector_features, args.use_mlp,
                                window_depth=args.window_depth, patch3d=(args.patch_depth, 4, 4),
-                               use_checkpoint=args.grad_checkpoint, **UNIFIED_CFGS[args.model_name])
+                               use_checkpoint=args.grad_checkpoint, in_ch3d=getattr(args, 'ct_channels', 1), **UNIFIED_CFGS[args.model_name])
         if args.pretrained_weights is not None:
             head_map = None
             if args.pretrained_heads:

@@ -95,6 +95,11 @@ def omni_engine(args, model_path, output_path, dataset_list, datasets_config, da
 
 
     # training setups
+    _ct_ch = [len((datasets_config[d].get('dataset_kwargs') or {}).get('hu_windows') or [None]) for d in dataset_list if datasets_config[d].get('dims', 2) == 3]
+    if len(set(_ct_ch)) > 1:
+        raise RuntimeError('all 3D datasets must use the same number of hu_windows: {}'.format(_ct_ch))
+    args.ct_channels = _ct_ch[0] if _ct_ch else 1
+    print('[ct_channels] CT input channels: {}'.format(args.ct_channels))
     model = build_omni_model(args, num_classes_list)
     teacher = build_omni_model(args, num_classes_list)     
     print(model)

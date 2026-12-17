@@ -37,12 +37,13 @@ GREY_MEAN, GREY_STD = 0.449, 0.226   # grey-level ImageNet stats; matches the RG
 
 class CTVolume(Dataset):
     def __init__(self, images_path, file_path, crop_size=None, resize=None, augment=None,
-                 volume_size=(128, 224, 224), hu_window=(-1000, 400), return_drr=True,
+                 volume_size=(128, 224, 224), hu_window=(-1000, 400), hu_windows=None, return_drr=True,
                  drr_size=224, drr_dir=None, annotation_percent=100, **unused):
         self.train = augment is None          # main_ark.py passes augment=None only for the train split
         self.images_path = images_path
         self.volume_size = tuple(int(v) for v in volume_size)
         self.hu_window = tuple(float(v) for v in hu_window)
+        self.hu_windows = [tuple(float(x) for x in w) for w in hu_windows] if hu_windows else None
         self.return_drr = bool(return_drr) and self.train
         self.drr_size = int(drr_size)
         self.drr_dir = os.path.join(images_path, drr_dir) if drr_dir else None
@@ -113,17 +114,28 @@ class CTVolume(Dataset):
         vol = load_volume(path)
         prewindowed = vol.dtype == np.uint8
         v = torch.from_numpy(np.ascontiguousarray(vol, dtype=np.float32))[None, None]
-        if prewindowed:
+        if self.hu_windows and not prewindowed:      # one channel per HU window
+            wins = self.hu_windows
+            to01 = lambda t: torch.cat([(t.clamp(lo, hi) - lo) / (hi - lo) for lo, hi in wins], dim=1)
+        elif self.hu_windows and len(self.hu_windows) > 1:
+            raise ValueError(f"{path}: hu_windows needs int16 HU volumes (prep --store hu16), got pre-windowed uint8")
+        elif prewindowed:
             to01 = lambda t: t / 255.0
         else:
             lo, hi = self.hu_window
             to01 = lambda t: (t.clamp(lo, hi) - lo) / (hi - lo)
+        nch = len(self.hu_windows) if (self.hu_windows and not prewindowed) else 1
+        if nch == 3:
+            mean = torch.tensor(IMNET_MEAN).view(1, 3, 1, 1, 1)
+            std = torch.tensor(IMNET_STD).view(1, 3, 1, 1, 1)
+        else:
+            mean, std = GREY_MEAN, GREY_STD
         label = torch.FloatTensor(self.img_label[index])
 
-        teacher = ((to01(self._resize(v)) - GREY_MEAN) / GREY_STD)[0]
+        teacher = ((to01(self._resize(v)) - mean) / std)[0]
         if not self.train:
             return teacher, teacher, label
-        student = ((self._intensity(to01(self._resize(self._random_crop(v)))) - GREY_MEAN) / GREY_STD)[0]
+        student = ((self._intensity(to01(self._resize(self._random_crop(v)))) - mean) / std)[0]
         if not self.return_drr:
             return student, teacher, label
         return student, teacher, label, self._drr(path, vol, prewindowed)

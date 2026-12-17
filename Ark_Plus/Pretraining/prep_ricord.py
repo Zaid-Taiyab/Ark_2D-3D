@@ -35,9 +35,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ct_utils import window_uint8, preview_panel, resample, center_fit, make_drr  # noqa: E402
 
 
+def store_volume(fixed, mode="uint8"):
+    """uint8: one lung window (old format); hu16: int16 HU clipped to [-1024, 3071] (multi-window loading)."""
+    if mode == "hu16":
+        return np.clip(np.round(fixed), -1024, 3071).astype(np.int16)
+    return window_uint8(fixed)
+
+
 def process_hu(hu, spacing, cfg):
     """Resample to the fixed field of view, centre-fit to cfg.shape, and make the DRR (numpy/scipy/cv2 only)."""
     target = tuple(f / s for f, s in zip(cfg.fov, cfg.shape))
+    hu = np.maximum(np.asarray(hu, dtype=np.float32), -1024.0)   # scanner padding -> air before resampling
     fixed = center_fit(resample(hu, spacing, target), cfg.shape, fill=-1024.0)
     drr = make_drr(fixed, size=cfg.drr_px, spacing_zx=(target[0], target[2]))
     return fixed, drr, target
@@ -217,7 +225,7 @@ def work(job):
         if CFG.inspect:
             cv2.imwrite(os.path.join(CFG.out, "inspect", vid + ".png"), preview_panel(fixed, drr, target))
             return vid, True, info
-        np.save(vol_p, window_uint8(fixed))
+        np.save(vol_p, store_volume(fixed, getattr(CFG, "store", "uint8")))
         cv2.imwrite(drr_p, drr)
         return vid, True, info.get("warning", "ok")
     except Exception:
@@ -309,6 +317,8 @@ def main():
     p.add_argument("--fov", default="360,360,360")
     p.add_argument("--shape", default="160,256,256")
     p.add_argument("--drr_px", type=int, default=512)
+    p.add_argument("--store", choices=["uint8", "hu16"], default="uint8",
+                   help="uint8: one lung window (old); hu16: int16 HU volumes for multi-window loading")
     p.add_argument("--lists_only", action="store_true")
     cfg = p.parse_args()
     cfg.fov = tuple(float(v) for v in cfg.fov.split(","))

@@ -183,6 +183,8 @@ def main():
     p.add_argument("--fov", default="360,360,360")
     p.add_argument("--shape", default="160,256,256")
     p.add_argument("--drr_px", type=int, default=512)
+    p.add_argument("--store", choices=["uint8", "hu16"], default="uint8",
+                   help="uint8: one lung window (old); hu16: int16 HU volumes for multi-window loading")
     p.add_argument("--lists_only", action="store_true")
     p.add_argument("--dry_run", action="store_true", help="tables and file matching only; process nothing")
     p.add_argument("--only", default="", help="file with image_ids (e.g. failed.txt): previews/processing of just these")
